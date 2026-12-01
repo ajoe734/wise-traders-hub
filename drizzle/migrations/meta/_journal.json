@@ -554,6 +554,13 @@
       "when": 1795604397490,
       "tag": "0078_traffic_debug_event_daily_evidence",
       "breakpoints": true
+    },
+    {
+      "idx": 79,
+      "version": "7",
+      "when": 1796108813963,
+      "tag": "0079_restrict_sales_basis_to_backend",
+      "breakpoints": true
     }
   ]
 }

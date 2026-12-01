@@ -55,6 +55,8 @@ Single-context：根目錄 `CONTEXT.md`（領域語彙，禁放實作細節）�
 
 ### Valuation fundamentals
 
+Keep `tw_sales_basis` backend-only with no direct anon/authenticated grants; members use `valuation_peer_multiples` and sync uses `filingVersionStore`/`commit_valuation_filing`; why: member estimates do not require exposing the entire internal denominator table.
+
 Holdings-drawer PE/PB/PS denominators come only from the read-only `valuation-fundamentals` Edge Function (pure math in `_shared/fundamentalsBasis.ts`, shared with Vitest); it reads only the database (filings `valuation_filing_versions`, prices `tw_price_history`, month revenue `tw_month_revenue`, shares `official_share_registry`) and returns `DATA_PENDING` + enqueues `market_data_requests` when data is missing; PE/PB/PS stay separate evidence, never intersected; personal scenarios stay device-local; why: keeps tokens server-side and forbids price-derived denominators.
 
 Client fundamentals cache freshness starts at request start; expired or Taipei-cross-day requests are not reused, and only the current in-flight request may cache or clear its entry; why: stale data must not pose as a new filing or overwrite newer requests.
