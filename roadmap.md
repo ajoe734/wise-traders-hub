@@ -93,3 +93,6 @@
 - [ ] traffic_events 目前**沒有任何生效的保留機制**：`traffic-cleanup`（呼叫 180 天刪除的 `cleanup_old_traffic`）未在 90 個排程內，从未自動執行；要不要排進去待使用者決定
 - [ ] 重複索引 `traffic_events_public_pages_time_cover`（78MB）與 `traffic_events_public_page_identity_cover`  predicate 相同且為其子集，可刪；待使用者決定
 - [ ] 重寫法人表／流量表回收磁碟（需約非交易時段）
+
+- [x] 簡之隊美股週記老師：帳號、照片、完整介紹與三個標籤已上架；訪客列表與1143/560/390/380頁面、老師本人登入與美元週記編輯器驗證成功。
+- [x] 簡之隊訂閱方案：月繳1980／年繳19800，唯一已核准上架方案；兩種結帳付款摘要及4項真實資料測試通過，未扣款。
