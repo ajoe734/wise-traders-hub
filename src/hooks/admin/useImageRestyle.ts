@@ -1,13 +1,15 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { supabase } from '@/integrations/supabase/client';
 import { frameImage } from '@/lib/articleImageFrame';
+import { imageSize, redrawChart } from '@/lib/chartRedrawRender';
+import type { ChartSpec } from '../../../supabase/functions/_shared/chartRedrawCore';
 import { canFrameAfterAiError, isRestylableUpload } from '@/lib/imageRestyle';
 
 export interface ImageSuggestion {
   oldSrc: string;
   newSrc?: string;
   blob?: Blob;
-  how?: 'restyle' | 'frame';
+  how?: 'restyle' | 'frame' | 'redraw';
   status: 'queued' | 'working' | 'ready' | 'accepted' | 'kept' | 'failed';
   error?: string;
 }
@@ -53,9 +55,10 @@ export function useImageRestyle(expertId?: string) {
       if (!current()) return;
       update(src, { status: 'working' });
       try {
-        let result: { route: 'frame' | 'restyle'; url?: string } = { route: 'frame' };
+        let result: { route: 'frame' | 'restyle' | 'redraw'; url?: string; spec?: ChartSpec } = { route: 'frame' };
         if (!forceFrame) {
-          const { data, error } = await supabase.functions.invoke('article-ai-image', { body: { expert_id: expertId, image_url: src } });
+          const size = await imageSize(src).catch(() => null);
+          const { data, error } = await supabase.functions.invoke('article-ai-image', { body: { expert_id: expertId, image_url: src, ...(size ? { image_width: size.w, image_height: size.h } : {}) } });
           if (error || data?.error) {
             let code = data?.error || 'ai_failed';
             if (error && 'context' in error && error.context instanceof Response) {
@@ -69,6 +72,14 @@ export function useImageRestyle(expertId?: string) {
         if (result?.route === 'restyle' && result.url) {
           update(src, { status: 'ready', how: 'restyle', newSrc: result.url });
         } else {
+          // 重畫只在數字與標記都核對通過時採用；否則退回 1:1 相框
+          const redrawn = result?.route === 'redraw' && result.spec ? await redrawChart(result.spec, src).catch(() => null) : null;
+          if (!current()) return;
+          if (redrawn) {
+            const url = URL.createObjectURL(redrawn); urls.current.add(url);
+            update(src, { status: 'ready', how: 'redraw', newSrc: url, blob: redrawn });
+            return;
+          }
           const blob = await frameImage(src);
           if (!current()) return;
           const url = URL.createObjectURL(blob); urls.current.add(url);
@@ -84,7 +95,7 @@ export function useImageRestyle(expertId?: string) {
     const entry = itemsRef.current.find((i) => i.oldSrc === src);
     if (!expertId || entry?.status !== 'ready' || !entry.newSrc) return;
     if (!entry.blob) return entry.newSrc;
-    const path = `${expertId}/frame-${Date.now()}-${crypto.randomUUID()}.png`;
+    const path = `${expertId}/${entry.how === 'redraw' ? 'redraw' : 'frame'}-${Date.now()}-${crypto.randomUUID()}.png`;
     const { error } = await supabase.storage.from('signal-media').upload(path, entry.blob, { contentType: 'image/png', upsert: false });
     if (error) throw error;
     const url = supabase.storage.from('signal-media').getPublicUrl(path).data.publicUrl;

@@ -12,6 +12,7 @@ describe('editorial image safety', () => {
   it('only original own uploads can be processed', () => {
     expect(isRestylableUpload(`${base}shot.jpg`, 'teacher')).toBe(true);
     expect(isRestylableUpload(`${base}frame-123.png`, 'teacher')).toBe(false);
+    expect(isRestylableUpload(`${base}redraw-123.png`, 'teacher')).toBe(false);
     expect(isRestylableUpload(`${base}ai-123.png`, 'teacher')).toBe(false);
     expect(isRestylableUpload(`${base}shot.jpg`, 'other')).toBe(false);
     expect(isRestylableUpload('https://evil.test/photo.png','teacher')).toBe(false);

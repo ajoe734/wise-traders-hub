@@ -53,14 +53,16 @@ export function ImageRestylePanel({ expertId, html, onChange, newImages = NONE }
       return <section key={src} className="space-y-2 border-b pb-3 last:border-b-0" data-testid="image-suggestion" data-src={src} data-state={item?.status || 'idle'}>
         {ready ? <>
           <div className="flex items-center justify-between gap-2">
-            <p className="text-sm font-bold text-foreground">{item.how === 'frame' ? '統一相框版' : 'AI 統一風格版'}</p>
+            <p className="text-sm font-bold text-foreground">{item.how === 'redraw' ? '重畫版' : item.how === 'frame' ? '統一相框版' : 'AI 統一風格版'}</p>
             {item.how === 'frame' && <span className="text-xs text-muted-foreground">文字與數字原樣保留</span>}
+            {item.how === 'redraw' && <span className="text-xs text-muted-foreground">數字已與原圖核對，標記位置請對照原圖</span>}
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <figure className="min-w-0 space-y-1"><figcaption className="text-xs text-muted-foreground">原圖</figcaption><a href={src} target="_blank" rel="noopener noreferrer" aria-label="檢視原圖"><img src={src} alt="原圖" className="w-full h-auto max-h-72 object-contain" /></a></figure>
             <figure className="min-w-0 space-y-1"><figcaption className="text-xs text-muted-foreground">新圖</figcaption><a href={item.newSrc} target="_blank" rel="noopener noreferrer" aria-label="檢視新圖"><img src={item.newSrc} alt="新圖" className="w-full h-auto max-h-72 object-contain" /></a></figure>
           </div>
           <div className="flex flex-wrap justify-end gap-2">
+            {item.how === 'redraw' && <Button type="button" size="sm" variant="ghost" disabled={!!accepting} onClick={() => { restyle.update(src, { status: 'kept' }); restyle.prepare(src, true); }}>改用相框版</Button>}
             <Button type="button" size="sm" variant="outline" disabled={!!accepting} onClick={() => restyle.update(src, { status: 'kept' })}>保留原圖</Button>
             <Button type="button" size="sm" disabled={!!accepting} onClick={() => accept(src)}>{accepting === src && <Loader2 className="mr-1 h-3 w-3 animate-spin" />}換成新圖</Button>
           </div>

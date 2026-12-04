@@ -5,7 +5,7 @@ export function canFrameAfterAiError(code: string): boolean {
   return ['quota_exceeded', 'ai_credits', 'ai_unavailable', 'ai_busy', 'ai_failed', 'ai_not_configured', 'internal'].includes(code);
 }
 export function isRestylableUpload(src: string, expertId: string): boolean {
-  return isOwnArticleUpload(src, import.meta.env.VITE_SUPABASE_URL, expertId) && !/\/(?:frame|ai)-[^/]+$/.test(src);
+  return isOwnArticleUpload(src, import.meta.env.VITE_SUPABASE_URL, expertId) && !/\/(?:frame|ai|redraw)-[^/]+$/.test(src);
 }
 export function imageSources(html: string): string[] {
   return [...new Set(Array.from(new DOMParser().parseFromString(html, 'text/html').querySelectorAll('img')).map((im) => im.getAttribute('src') || '').filter(Boolean))];
