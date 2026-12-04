@@ -23,6 +23,7 @@ import {
 } from '@/pages/_signalEditor/types';
 import { CapitalPanel } from '@/pages/_signalEditor/CapitalPanel';
 import { BrokerageImportPanel } from '@/pages/_signalEditor/BrokerageImportPanel';
+import { ScreenshotImportPanel } from '@/pages/_signalEditor/ScreenshotImportPanel';
 import { TradeCard } from '@/pages/_signalEditor/TradeCard';
 import {
   buildPublishRows, buildTeachingOnlyRow, buildSimulatedPositions, computeCashSim, validateSignalBatch,
@@ -505,6 +506,16 @@ const SignalEditor = () => {
             updateTrade={updateTrade}
             currency={currency}
             assetClass={assetClass}
+          />
+        )}
+
+        {!isTeachingOnly && (
+          <ScreenshotImportPanel
+            expertId={expert?.id}
+            assetClass={assetClass}
+            openPositions={openPositions}
+            trades={trades}
+            setTrades={setTrades}
           />
         )}
 

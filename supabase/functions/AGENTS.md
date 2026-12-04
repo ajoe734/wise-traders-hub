@@ -42,3 +42,7 @@ Credit-card refunds go only through company_admin `ecpay-refund` (pure `_shared/
 ### External conversion report
 
 `ig-conversion-report` is GET-only, authenticated by `x-report-key` vs secret `REPORT_API_KEY`, reads only the service-role-only `get_ig_conversion_report` RPC (`rows`) plus `revenue_splits` grouped by Taipei date + expert slug via `groupExpertDaily` (`expert_daily`, same source as `get_expert_revenue_breakdown`) and whitelists aggregate fields via `_shared/igReportCore.ts`; its rate limit is in-memory per instance; why: external schedulers get daily aggregates without writes, member identifiers, or a callable RPC for logged-in users.
+
+### Brokerage screenshot import
+
+Brokerage screenshots reach journals only through `journal-holdings-ocr` (pure `_shared/holdingsOcrCore.ts`, schema limited to symbol/quantity/unit cost, image never stored or logged) and pure `src/lib/journalScreenshotImport.ts`, which reuses the Plaid ledger comparison; only a position absent from the ledger may be pre-filled as a buy at the screenshot unit cost, and nothing is written until the teacher applies and publishes; why: an average cost is not a trade price for existing positions, and account identifiers must have no field to leak through.
