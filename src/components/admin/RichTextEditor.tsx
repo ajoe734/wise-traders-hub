@@ -9,6 +9,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { AIAssistMenu, AIAssistMode } from './AIAssistMenu';
 import { supabase } from '@/integrations/supabase/client';
 import { toast } from 'sonner';
+import { ImageRestylePanel } from './ImageRestylePanel';
 
 export interface RichTextEditorProps {
   value: string;
@@ -18,6 +19,8 @@ export interface RichTextEditorProps {
   onAIAssist?: (mode: AIAssistMode, currentHtml: string, instruction?: string) => Promise<string>;
   aiField?: 'reason_summary' | 'reason_detail' | 'risk_notes' | 'learning_points' | 'overall_summary';
   uploadFolder?: string;
+  /** Journal-only automatic image suggestions; article tools remain manual. */
+  restyleExpertId?: string;
   className?: string;
   /** 部落格文章模式：大／小標、重點句、分隔線，按鈕直接寫中文 */
   articleMode?: boolean;
@@ -34,9 +37,11 @@ type UploadItem = {
   controller?: AbortController;
 };
 
-export const RichTextEditor = ({ value, onChange, placeholder, minHeight = 100, onAIAssist, aiField, uploadFolder, className, articleMode }: RichTextEditorProps) => {
+export const RichTextEditor = ({ value, onChange, placeholder, minHeight = 100, onAIAssist, aiField, uploadFolder, className, articleMode, restyleExpertId }: RichTextEditorProps) => {
   const fileInputRef = useRef<HTMLInputElement>(null);
   const [uploading, setUploading] = useState(false);
+  const [newImages, setNewImages] = useState<string[]>([]);
+  useEffect(() => { setNewImages([]); }, [restyleExpertId]);
   const [uploads, setUploads] = useState<UploadItem[]>([]);
   // 用 ref 持有最新狀態，避免異步流程拿到舊的 closure
   const uploadsRef = useRef<UploadItem[]>([]);
@@ -100,6 +105,7 @@ export const RichTextEditor = ({ value, onChange, placeholder, minHeight = 100, 
         setItem(id, { status: 'failed', error: e?.message || '插入失敗' });
         return;
       }
+      if (restyleExpertId) setNewImages((prev) => [...prev, publicUrl]);
       setItem(id, { status: 'done' });
       setTimeout(() => setUploads((u) => u.filter((x) => x.id !== id)), 1500);
     } catch (e: any) {
@@ -109,7 +115,7 @@ export const RichTextEditor = ({ value, onChange, placeholder, minHeight = 100, 
     } finally {
       setUploading(false);
     }
-  }, [uploadFolder]);
+  }, [uploadFolder, restyleExpertId]);
 
   const retryUpload = useCallback((id: string) => {
     setUploads((u) => u.map((x) => (x.id === id ? { ...x, status: 'uploading', error: undefined, controller: new AbortController() } : x)));
@@ -430,6 +436,8 @@ export const RichTextEditor = ({ value, onChange, placeholder, minHeight = 100, 
       )}
 
       <EditorContent editor={editor} />
+      {restyleExpertId && <ImageRestylePanel expertId={restyleExpertId} html={value} newImages={newImages}
+        onChange={(html) => { editor.commands.setContent(html); }} />}
     </div>
   );
 };

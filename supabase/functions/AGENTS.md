@@ -21,7 +21,7 @@ Page-facing read endpoints (`valuation-fundamentals`, `checkup-sparkline`) never
 
 ### Article AI assist
 
-Article image restyle/tidy go only through `article-ai-image` / `article-ai-tidy` with pure gates in `_shared/articleAiCore.ts`; any image not confidently text-free is framed deterministically client-side (`src/lib/articleImageFrame.ts`, 1:1 pixels), and tidy output is rejected unless words and image order are identical; why: AI must never alter financial numbers or teacher wording.
+Article and journal image suggestions share `useImageRestyle` and `ImageRestylePanel`, with journal uploads queued automatically and replacement only after explicit acceptance; article restyle/tidy go only through `article-ai-image` / `article-ai-tidy` with pure gates in `_shared/articleAiCore.ts`; any image not confidently text-free is framed deterministically client-side (`src/lib/articleImageFrame.ts`, 1:1 pixels), and tidy output is rejected unless words and image order are identical; why: AI must never alter financial numbers or teacher wording.
 
 ### Historical backfill lifecycle
 

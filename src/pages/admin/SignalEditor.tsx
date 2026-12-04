@@ -541,6 +541,7 @@ const SignalEditor = () => {
                 <Label>整體摘要</Label>
                 <RichTextEditor
                   uploadFolder={expert?.id}
+                  restyleExpertId={expert?.id}
                   value={overallSummary}
                   onChange={setOverallSummary}
                   placeholder="這週的市場觀察與整體想法⋯"
@@ -588,6 +589,7 @@ const SignalEditor = () => {
               <Label>本週教學重點</Label>
               <RichTextEditor
                 uploadFolder={expert?.id}
+                  restyleExpertId={expert?.id}
                 value={learningPoints}
                 onChange={setLearningPoints}
                 placeholder="老師對學生的歸納，可條列⋯"

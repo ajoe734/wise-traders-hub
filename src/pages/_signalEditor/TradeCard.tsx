@@ -256,6 +256,7 @@ export function TradeCard({
           <Label className="text-xs">為什麼這樣操作？</Label>
           <RichTextEditor
             uploadFolder={expertId}
+            restyleExpertId={expertId}
             value={t.reasonSummary}
             onChange={(html) => updateTrade(idx, { reasonSummary: html })}
             placeholder="決策摘要、訊號背後的理由…"
@@ -274,6 +275,7 @@ export function TradeCard({
           <Label className="text-xs">部位控管想法</Label>
           <RichTextEditor
             uploadFolder={expertId}
+            restyleExpertId={expertId}
             value={t.reasonDetail}
             onChange={(html) => updateTrade(idx, { reasonDetail: html })}
             placeholder="進出場條件、停損停利、加碼計畫…"
@@ -286,6 +288,7 @@ export function TradeCard({
           <Label className="text-xs">風險提醒</Label>
           <RichTextEditor
             uploadFolder={expertId}
+            restyleExpertId={expertId}
             value={t.riskNotes}
             onChange={(html) => updateTrade(idx, { riskNotes: html })}
             placeholder="可能出錯的情境、停損點、總曝險…"
