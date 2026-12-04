@@ -65,9 +65,11 @@ export function ScreenshotImportPanel({ expertId, assetClass, openPositions, tra
   if (assetClass !== 'us_stock' || !expertId) return null;
 
   const recognise = async (files: File[]) => {
-    const imgs = files.filter((f) => f.type.startsWith('image/')).slice(0, MAX_IMAGES);
+    const all = files.filter((f) => f.type.startsWith('image/'));
+    const imgs = all.slice(0, MAX_IMAGES);
     if (!imgs.length) return;
-    setBusy(true); setNotice('');
+    const skipped = all.length > MAX_IMAGES ? `一次最多 ${MAX_IMAGES} 張，只辨識了前 ${MAX_IMAGES} 張，其餘 ${all.length - MAX_IMAGES} 張未讀取。` : '';
+    setBusy(true); setNotice(skipped);
     try {
       const images = await Promise.all(imgs.map(toDataUrl));
       const { data, error } = await supabase.functions.invoke('journal-holdings-ocr', { body: { expert_id: expertId, images } });
@@ -121,8 +123,12 @@ export function ScreenshotImportPanel({ expertId, assetClass, openPositions, tra
                       <Input className="h-8 w-24" inputMode="decimal" value={r.unitCost} aria-label="單位成本" onChange={(e) => patch(r.id, { unitCost: e.target.value })} />
                     </div>
                     <p className="text-xs text-muted-foreground pl-6">
-                      {r.needsReview && <span className="font-bold text-foreground">請核對：{r.reason || '辨識把握不足'}　</span>}
-                      帳本 {fmt(c?.ledgerQty || 0)} 股・{c?.reason || STATUS[c?.status || 'unsupported']}
+                      {c?.status === 'unsupported'
+                        ? <span className="font-bold text-foreground">請修正：{c.reason || r.reason || '無法帶入'}</span>
+                        : <>
+                          {r.needsReview && <span className="font-bold text-foreground">請核對後再勾選{/不一致|把握/.test(r.reason || '') ? `：${r.reason!.replace(/，請核對$/, '')}` : ''}　</span>}
+                          帳本 {fmt(c?.ledgerQty || 0)} 股・{STATUS[c?.status || 'unsupported']}
+                        </>}
                     </p>
                   </div>
                 );

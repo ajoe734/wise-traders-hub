@@ -75,6 +75,11 @@ export function CapitalPanel({
           送出後預估可用現金：<span className="font-medium">{fmt(cashSim.remaining)}</span>
           {cashSim.remaining < 0 && <span className="ml-2">⚠ 已超過上限，將被擋下</span>}
         </div>
+        {!(Number(capital.starting_capital) > 0) && (
+          <p className="text-sm font-bold text-foreground" data-testid="capital-unset-hint">
+            尚未設定起始資金：請先到「個人檔案」設定，否則買進無法正式發布。第一篇週記發布後起始資金就不能再改。
+          </p>
+        )}
 
         {capital.open_positions.length > 0 && (
           <div className="space-y-2">
