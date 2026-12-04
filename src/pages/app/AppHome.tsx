@@ -28,6 +28,8 @@ type DbSubscription = MemberSubscriptionRow;
 function ExpertPerfRow({ sub }: { sub: DbSubscription }) {
   const { data: perf } = useExpertPerformance(sub.expert.id || undefined);
   const cumulative = perf?.total_return_pct ?? 0;
+  // 老師還沒有任何已公開的交易紀錄時，不顯示 +0.00%（會被誤讀成績效持平）
+  const hasRecord = !!perf && Number(perf.total_trades ?? 0) > 0;
 
   return (
     <Link 
@@ -44,7 +46,7 @@ function ExpertPerfRow({ sub }: { sub: DbSubscription }) {
       </div>
       <div className="flex items-center gap-3 text-xs">
         <span className={cn("font-medium", cumulative > 0 ? "text-success" : cumulative < 0 ? "text-destructive" : sub.expert.role === 'mentor' ? "text-learning-accent" : "text-signals-accent")}>
-          總報酬 {cumulative >= 0 ? '+' : ''}{Number(cumulative).toFixed(2)}%
+          {hasRecord ? `總報酬 ${cumulative >= 0 ? '+' : ''}${Number(cumulative).toFixed(2)}%` : '尚無績效紀錄'}
         </span>
         <ChevronRight className="h-3.5 w-3.5 text-muted-foreground" />
       </div>

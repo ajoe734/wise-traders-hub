@@ -117,4 +117,33 @@ describe('Register form validation', () => {
       expect(registerMock).toHaveBeenCalledWith('a@b.co', 'longenough', 'Alice');
     });
   });
+  const CHECKOUT = '/checkout/jian-team/42d5b2cd-2758-4425-b4ee-4c533da023d6?cycle=yearly';
+  async function fillAndSubmit() {
+    registerMock.mockResolvedValue({ success: true });
+    renderRegister();
+    fireEvent.change(screen.getByLabelText('姓名'), { target: { value: 'Alice' } });
+    fireEvent.change(screen.getByLabelText('電子郵件'), { target: { value: 'a@b.co' } });
+    fireEvent.change(screen.getByLabelText('密碼'), { target: { value: 'longenough' } });
+    fireEvent.change(screen.getByLabelText('確認密碼'), { target: { value: 'longenough' } });
+    fireEvent.click(screen.getByRole('button', { name: '建立帳號' }));
+  }
+
+  it('returns a visitor who came from checkout back to that checkout after registering', async () => {
+    sessionStorage.setItem('redirect_after_login', CHECKOUT);
+    await fillAndSubmit();
+    await waitFor(() => expect(navigateMock).toHaveBeenCalledWith(CHECKOUT));
+    expect(sessionStorage.getItem('redirect_after_login')).toBeNull();
+  });
+
+  it('goes to /app after registering when no checkout was pending', async () => {
+    sessionStorage.removeItem('redirect_after_login');
+    await fillAndSubmit();
+    await waitFor(() => expect(navigateMock).toHaveBeenCalledWith('/app'));
+  });
+
+  it('ignores an off-site redirect target after registering', async () => {
+    sessionStorage.setItem('redirect_after_login', '//evil.example/checkout');
+    await fillAndSubmit();
+    await waitFor(() => expect(navigateMock).toHaveBeenCalledWith('/app'));
+  });
 });

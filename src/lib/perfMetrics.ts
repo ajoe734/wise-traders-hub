@@ -118,7 +118,9 @@ function startTracking(route: string) {
   const paintObs = safeObserve('paint', (list) => {
     for (const entry of list.getEntries()) {
       if (entry.name === 'first-contentful-paint' && page.fcp == null) {
-        page.fcp = entry.startTime - page.startedAt;
+        // 站內換頁時，瀏覽器回報的時間可能早於本頁起點；負值不是有效量測
+        const v = entry.startTime - page.startedAt;
+        if (v >= 0) page.fcp = v;
       }
     }
   });
@@ -126,7 +128,8 @@ function startTracking(route: string) {
 
   const lcpObs = safeObserve('largest-contentful-paint', (list) => {
     for (const entry of list.getEntries()) {
-      page.lcp = (entry as PerformanceEntry).startTime - page.startedAt;
+      const v = (entry as PerformanceEntry).startTime - page.startedAt;
+      if (v >= 0) page.lcp = v;
     }
   });
   if (lcpObs) page.observers.push(lcpObs);

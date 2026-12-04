@@ -1,4 +1,4 @@
-import { useParams, Link, useNavigate, useSearchParams } from 'react-router-dom';
+import { useParams, Link, useNavigate, useSearchParams, useLocation } from 'react-router-dom';
 import { SEO } from '@/components/SEO';
 import { ShareButton } from '@/components/ShareButton';
 import { buildOgCardUrl } from '@/lib/shareUrl';
@@ -61,6 +61,17 @@ const ExpertProfile = () => {
   const dbPlans = expert?.plans ?? [];
   const subscribedPlanIds = bundle?.mySubscribedPlanIds ?? new Set<string>();
   const subscriberCount = bundle?.subscriberCount ?? null;
+
+  // 「返回方案」與會員版老師頁都用 #plans 進來；資料載入後方案區才存在，需在此捲動。
+  const { hash } = useLocation();
+  const expertLoadedId = expert?.id;
+  useEffect(() => {
+    if (!expertLoadedId || hash !== '#plans') return;
+    const t = window.setTimeout(() => {
+      document.getElementById('plans')?.scrollIntoView({ block: 'start' });
+    }, 0);
+    return () => window.clearTimeout(t);
+  }, [expertLoadedId, hash]);
 
   const expertNotFound = bundleFetched && !expert;
   const loading = bundleLoading && !expert;
@@ -247,7 +258,7 @@ const ExpertProfile = () => {
                   {expertInfo.styleTags.map(tag => (
                     <Badge key={tag} variant="secondary" className="text-sm px-3 py-1">{tag}</Badge>
                   ))}
-                  {expertInfo.markets.map(market => (
+                  {expertInfo.markets.filter(market => !expertInfo.styleTags.includes(market)).map(market => (
                     <Badge key={market} variant="outline" className="text-sm px-3 py-1">{market}</Badge>
                   ))}
                 </div>

@@ -57,6 +57,7 @@ interface DbPlan {
   id: string;
   plan_type: string;
   price_monthly: number;
+  price_yearly?: number | null;
   name: string;
   description: string | null;
 }
@@ -87,7 +88,7 @@ const AppExpertDetail = () => {
       if (!dbExpert) return [];
       const { data: plans } = await supabase
         .from("expert_plans")
-        .select("id, plan_type, price_monthly, name, description")
+        .select("id, plan_type, price_monthly, price_yearly, name, description")
         .eq("expert_id", dbExpert.id)
         .eq("is_active", true)
         .order("price_monthly");
@@ -279,6 +280,11 @@ const AppExpertDetail = () => {
                       <span className="text-3xl font-bold">NT$ {mainPlan.price_monthly.toLocaleString()}</span>
                       <span className="text-sm text-muted-foreground">/月</span>
                     </div>
+                    {mainPlan.price_yearly ? (
+                      <p className="text-xs text-muted-foreground -mt-3 mb-4">
+                        年繳 NT$ {mainPlan.price_yearly.toLocaleString()}（省 {Math.round((1 - mainPlan.price_yearly / (mainPlan.price_monthly * 12)) * 100)}%）
+                      </p>
+                    ) : null}
                     <ul className="space-y-2 mb-4">
                       {mainMeta.features.map((feature, idx) => (
                         <li key={idx} className="flex items-center gap-2 text-sm">
@@ -286,7 +292,7 @@ const AppExpertDetail = () => {
                         </li>
                       ))}
                     </ul>
-                    <Button className={`w-full ${isAdvisor ? 'bg-advisor hover:bg-advisor/90' : 'bg-mentor hover:bg-mentor/90'} text-white`} onClick={() => navigate(`/expert/${slug}`)}>
+                    <Button className={`w-full ${isAdvisor ? 'bg-advisor hover:bg-advisor/90' : 'bg-mentor hover:bg-mentor/90'} text-white`} onClick={() => navigate(`/expert/${slug}#plans`)}>
                       立即訂閱
                     </Button>
                   </CardContent>
@@ -303,7 +309,7 @@ const AppExpertDetail = () => {
               subscribedPlanTypes={subscribedPlanTypes}
               isCompanyAdmin={isCompanyAdmin}
               isOwnExpert={isOwnExpert}
-              onSubscribeClick={() => navigate(`/expert/${slug}`)}
+              onSubscribeClick={() => navigate(`/expert/${slug}#plans`)}
               lockReason={expertSubHistory.length > 0 ? 'expired' : 'none'}
               planLabel={mainMeta?.title}
               rolePalette={isAdvisor ? 'advisor' : 'mentor'}

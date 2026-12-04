@@ -1,3 +1,4 @@
+import { consumePostAuthRedirect } from '@/lib/postAuthRedirect';
 import { useState, useEffect } from 'react';
 import { SEO } from '@/components/SEO';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
@@ -27,8 +28,7 @@ const Login = () => {
     if (!pendingRedirect || !isAuthenticated || !user) return;
 
     // Check sessionStorage for redirect target (survives page refresh)
-    const savedRedirect = sessionStorage.getItem('redirect_after_login');
-    sessionStorage.removeItem('redirect_after_login');
+    const savedRedirect = consumePostAuthRedirect();
 
     if (savedRedirect) {
       navigate(savedRedirect, { replace: true });
@@ -78,7 +78,7 @@ const Login = () => {
     const fromLocation = (location as any).state?.from;
     const returnTo = fromLocation
       ? `${fromLocation.pathname || ''}${fromLocation.search || ''}${fromLocation.hash || ''}`
-      : '/app';
+      : (consumePostAuthRedirect() ?? '/app');
     // Persist LINE return target in case the query string is lost during the OAuth round-trip
     sessionStorage.setItem('line_login_return_to', returnTo);
     const appOrigin = window.location.origin;

@@ -204,9 +204,12 @@ const persistOptions = queryPersister
       maxAge: 24 * 60 * 60 * 1000, // 24h
       buster: "v1",
       dehydrateOptions: {
-        shouldDehydrateQuery: (query: { queryKey: readonly unknown[] }) => {
+        shouldDehydrateQuery: (query: { queryKey: readonly unknown[]; state?: { status?: string } }) => {
           const head = query.queryKey?.[0];
+          // 只存已成功的查詢：進行中的查詢會把 promise 存成普通物件，
+          // 下次還原時丟出「promise.then is not a function」。
           return (
+            query.state?.status === "success" &&
             typeof head === "string" &&
             (PERSISTED_QUERY_PREFIXES as readonly string[]).includes(head)
           );

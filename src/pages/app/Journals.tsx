@@ -183,7 +183,7 @@ const fetchJournalsData = async (userId: string | undefined, isTester: boolean, 
 };
 
 const Journals = () => {
-  const { user } = useAuth();
+  const { user, hasRole } = useAuth();
   const { userId: effectiveUserId, isViewAs } = useEffectiveUserId();
   const isTester = isViewAs ? false : (user?.isTester ?? false);
   const { previewExpertId } = usePreviewMode();
@@ -390,13 +390,14 @@ const Journals = () => {
         ) : (
           <Card>
             <CardContent className="p-6 text-center text-muted-foreground">
-              目前沒有新的週記
+              <p>老師尚未發布週記</p>
+              <p className="text-sm mt-1">您的訂閱已生效，老師發布後會自動出現在這裡。</p>
             </CardContent>
           </Card>
         )}
 
         {/* 診斷面板：當週記為空時顯示，協助釐清為何看不到 */}
-        {!loading && weekGroups.length === 0 && diag && (
+        {!loading && weekGroups.length === 0 && diag && (isTester || hasRole('company_admin')) && (
           <Card>
             <CardContent className="p-4 space-y-3 text-sm">
               <div className="font-medium">為什麼看不到週記？</div>

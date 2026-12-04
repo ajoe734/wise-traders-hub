@@ -58,7 +58,8 @@ export function useCheckoutData(params: {
 
   useEffect(() => {
     const fetchData = async () => {
-      if (!planId || !slug) return;
+      // 未登入者會被結帳頁導去登入；此時不發出只有會員能讀的請求（會被拒絕並留下錯誤）
+      if (!planId || !slug || !userId) return;
       const nowIso = new Date().toISOString();
       const [planRes, providerRes, subsRes] = await Promise.all([
         supabase

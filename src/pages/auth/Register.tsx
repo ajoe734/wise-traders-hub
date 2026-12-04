@@ -10,6 +10,7 @@ import { useAuth } from '@/contexts/AuthContext';
 import { useToast } from '@/hooks/use-toast';
 import { Loader2, MessageCircle } from 'lucide-react';
 import { track } from '@/lib/analytics/events';
+import { consumePostAuthRedirect } from '@/lib/postAuthRedirect';
 
 const Register = () => {
   const [name, setName] = useState('');
@@ -47,7 +48,8 @@ const Register = () => {
         title: '註冊成功',
         description: '歡迎加入！',
       });
-      navigate('/app');
+      // 從結帳頁被導來註冊的新會員，註冊完要回到原本的結帳頁
+      navigate(consumePostAuthRedirect() ?? '/app');
     } else {
       toast({
         title: '註冊失敗',
@@ -63,7 +65,7 @@ const Register = () => {
     track('auth_signup_submit', { method: 'line' });
     const supabaseUrl = import.meta.env.VITE_SUPABASE_URL;
     const callbackUrl = `${supabaseUrl}/functions/v1/line-login-callback`;
-    const returnTo = '/app';
+    const returnTo = consumePostAuthRedirect() ?? '/app';
     sessionStorage.setItem('line_login_return_to', returnTo);
     const appOrigin = window.location.origin;
     const authorizeUrl = `${supabaseUrl}/functions/v1/line-login-authorize?redirect_uri=${encodeURIComponent(callbackUrl)}&return_to=${encodeURIComponent(returnTo)}&app_origin=${encodeURIComponent(appOrigin)}`;
