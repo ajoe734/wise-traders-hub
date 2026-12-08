@@ -1,0 +1,1734 @@
+{
+  "status": "BLOCKED_NO_APPROVED_STORAGE_DELETE_ENDPOINT",
+  "deleted": 0,
+  "objects": [
+    {
+      "bucket": "signal-media",
+      "bytes": 270099,
+      "created_at": "2026-12-04T02:26:35.02408+00:00",
+      "id": "962496b5-a220-4738-aee4-bb0ddfc840ba",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796351194033-fe7ill.jpg",
+      "http_status": 200,
+      "sha256": "a86d0b53a7f02aaecc21f4db861e3ef2c2dff2f68fd2f3e179a93eff22e69221",
+      "download_bytes": 270099,
+      "dimensions": [
+        1320,
+        573
+      ],
+      "disposition": "protected_original",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 272788,
+      "created_at": "2026-12-04T02:27:23.61188+00:00",
+      "id": "c095e386-80dc-4753-8111-6ffb9c8fa6e0",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796351242746-51rzzl.jpg",
+      "http_status": 200,
+      "sha256": "459905117fbd6fbd71e9bb7e8b9987f11b7a57e02b3346fcaf681ed372dade23",
+      "download_bytes": 272788,
+      "dimensions": [
+        1321,
+        572
+      ],
+      "disposition": "protected_original",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 239196,
+      "created_at": "2026-12-04T02:27:46.988779+00:00",
+      "id": "856e1199-2d59-468e-a7cb-0d9ad2fe57e4",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796351266471-g6gccb.jpg",
+      "http_status": 200,
+      "sha256": "6bc285254532e3fdb3c7c43ee28a89930cc47cfee182941275c13fe6a8059b93",
+      "download_bytes": 239196,
+      "dimensions": [
+        1316,
+        571
+      ],
+      "disposition": "protected_original",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 239196,
+      "created_at": "2026-12-04T02:28:32.539871+00:00",
+      "id": "0f7ae77d-900c-4412-a01f-ac6bda67ed6a",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796351312035-leo4vk.jpg",
+      "http_status": 200,
+      "sha256": "6bc285254532e3fdb3c7c43ee28a89930cc47cfee182941275c13fe6a8059b93",
+      "download_bytes": 239196,
+      "dimensions": [
+        1316,
+        571
+      ],
+      "disposition": "protected_original",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 278041,
+      "created_at": "2026-12-04T02:28:58.877606+00:00",
+      "id": "bfbac4ad-2ebc-45f6-a2e2-9222e02380d2",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796351338427-7p0wqc.jpg",
+      "http_status": 200,
+      "sha256": "e80aa0a70f079fcd37c17aefe7339239b4a3c2a7e5ff3fd4006d7cb02a2495d8",
+      "download_bytes": 278041,
+      "dimensions": [
+        1312,
+        576
+      ],
+      "disposition": "protected_original",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 91836,
+      "created_at": "2026-12-04T07:52:13.314357+00:00",
+      "id": "866e5a1e-674c-4bae-8587-03906eb87441",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796370732323-i68tpj.png",
+      "http_status": 200,
+      "sha256": "ba026d56bb8159af5816ea601f67558bd14ed6bdcb27f162c78ef2069a0c7f80",
+      "download_bytes": 91836,
+      "dimensions": [
+        1327,
+        570
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 259422,
+      "created_at": "2026-12-04T07:52:13.863258+00:00",
+      "id": "c725823b-4712-478b-81c6-e5125201249b",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796370732489-h8o2c4.jpg",
+      "http_status": 200,
+      "sha256": "77aeeee911bf502c9b8859893d014181629dd605b06305fe10ffe7722a11cafa",
+      "download_bytes": 259422,
+      "dimensions": [
+        1315,
+        576
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 91836,
+      "created_at": "2026-12-04T07:52:13.896806+00:00",
+      "id": "67a4cc0b-356e-4539-ab6d-ecd09e86aa09",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796370732928-3twq80.png",
+      "http_status": 200,
+      "sha256": "ba026d56bb8159af5816ea601f67558bd14ed6bdcb27f162c78ef2069a0c7f80",
+      "download_bytes": 91836,
+      "dimensions": [
+        1327,
+        570
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 270099,
+      "created_at": "2026-12-04T07:52:14.0045+00:00",
+      "id": "93d89e19-6018-498d-889d-6bdf024967ba",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796370732659-1rdckd.jpg",
+      "http_status": 200,
+      "sha256": "a86d0b53a7f02aaecc21f4db861e3ef2c2dff2f68fd2f3e179a93eff22e69221",
+      "download_bytes": 270099,
+      "dimensions": [
+        1320,
+        573
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 239196,
+      "created_at": "2026-12-04T07:52:14.089309+00:00",
+      "id": "d437cbde-7451-484a-933a-60108e2b87c0",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796370732805-cmnqja.jpg",
+      "http_status": 200,
+      "sha256": "6bc285254532e3fdb3c7c43ee28a89930cc47cfee182941275c13fe6a8059b93",
+      "download_bytes": 239196,
+      "dimensions": [
+        1316,
+        571
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 176338,
+      "created_at": "2026-12-04T07:52:42.102354+00:00",
+      "id": "fc62f246-30f8-4f02-8736-3240ec16b3d4",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/frame-1796370760878-93448a64-0c7b-4fc9-84c2-8eb6ace2ca31.png",
+      "http_status": 200,
+      "sha256": "2b2272504daa60b701152173c2ea23587eb11481569fb9418b61fb0ee13243dc",
+      "download_bytes": 176338,
+      "dimensions": [
+        1432,
+        806
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 270099,
+      "created_at": "2026-12-04T07:52:50.542327+00:00",
+      "id": "c21fcc0e-dc1d-46cd-aa06-5352c1e7519f",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796370769669-ovf4jf.jpg",
+      "http_status": 200,
+      "sha256": "a86d0b53a7f02aaecc21f4db861e3ef2c2dff2f68fd2f3e179a93eff22e69221",
+      "download_bytes": 270099,
+      "dimensions": [
+        1320,
+        573
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 91836,
+      "created_at": "2026-12-04T07:52:50.590992+00:00",
+      "id": "d1818b70-95f4-4166-9aeb-67b17747f09d",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796370769668-gftjwv.png",
+      "http_status": 200,
+      "sha256": "ba026d56bb8159af5816ea601f67558bd14ed6bdcb27f162c78ef2069a0c7f80",
+      "download_bytes": 91836,
+      "dimensions": [
+        1327,
+        570
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 259422,
+      "created_at": "2026-12-04T07:52:50.833069+00:00",
+      "id": "1571e4af-26b1-4af0-935b-ebdba44cccc7",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796370769668-t1655e.jpg",
+      "http_status": 200,
+      "sha256": "77aeeee911bf502c9b8859893d014181629dd605b06305fe10ffe7722a11cafa",
+      "download_bytes": 259422,
+      "dimensions": [
+        1315,
+        576
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 239196,
+      "created_at": "2026-12-04T07:52:50.973376+00:00",
+      "id": "83ddf003-32f7-4ae5-a4a1-66e27704da5b",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796370769669-scbcbw.jpg",
+      "http_status": 200,
+      "sha256": "6bc285254532e3fdb3c7c43ee28a89930cc47cfee182941275c13fe6a8059b93",
+      "download_bytes": 239196,
+      "dimensions": [
+        1316,
+        571
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 91836,
+      "created_at": "2026-12-04T07:54:52.44621+00:00",
+      "id": "c0157f51-2904-4b91-8d21-51240e632e85",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796370891433-tc7hce.png",
+      "http_status": 200,
+      "sha256": "ba026d56bb8159af5816ea601f67558bd14ed6bdcb27f162c78ef2069a0c7f80",
+      "download_bytes": 91836,
+      "dimensions": [
+        1327,
+        570
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 259422,
+      "created_at": "2026-12-04T07:54:52.795353+00:00",
+      "id": "a3a07ad5-b5dd-4666-a991-d25b64da338c",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796370891544-xfqkxi.jpg",
+      "http_status": 200,
+      "sha256": "77aeeee911bf502c9b8859893d014181629dd605b06305fe10ffe7722a11cafa",
+      "download_bytes": 259422,
+      "dimensions": [
+        1315,
+        576
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 91836,
+      "created_at": "2026-12-04T07:54:52.815125+00:00",
+      "id": "03f14c07-2a2b-4e89-8e11-c720f9cf3667",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796370891876-4tmpro.png",
+      "http_status": 200,
+      "sha256": "ba026d56bb8159af5816ea601f67558bd14ed6bdcb27f162c78ef2069a0c7f80",
+      "download_bytes": 91836,
+      "dimensions": [
+        1327,
+        570
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 270099,
+      "created_at": "2026-12-04T07:54:53.011149+00:00",
+      "id": "bcd89746-3b78-4bef-b215-aa8a920d4d93",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796370891661-2e9gm7.jpg",
+      "http_status": 200,
+      "sha256": "a86d0b53a7f02aaecc21f4db861e3ef2c2dff2f68fd2f3e179a93eff22e69221",
+      "download_bytes": 270099,
+      "dimensions": [
+        1320,
+        573
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 239196,
+      "created_at": "2026-12-04T07:54:53.061057+00:00",
+      "id": "c38219ff-be33-4291-9a51-7d5221a75a8f",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796370891772-ug0dvy.jpg",
+      "http_status": 200,
+      "sha256": "6bc285254532e3fdb3c7c43ee28a89930cc47cfee182941275c13fe6a8059b93",
+      "download_bytes": 239196,
+      "dimensions": [
+        1316,
+        571
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 176338,
+      "created_at": "2026-12-04T07:55:13.57391+00:00",
+      "id": "e57e8e29-8d2c-441e-9a14-62a02c200f23",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/frame-1796370912373-a2ad7834-2db9-4867-be0c-ab96e2107b25.png",
+      "http_status": 200,
+      "sha256": "2b2272504daa60b701152173c2ea23587eb11481569fb9418b61fb0ee13243dc",
+      "download_bytes": 176338,
+      "dimensions": [
+        1432,
+        806
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 239196,
+      "created_at": "2026-12-04T07:55:21.339312+00:00",
+      "id": "fbb59bd1-1e09-4dda-b5b9-8ca191593850",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796370920493-wi1crm.jpg",
+      "http_status": 200,
+      "sha256": "6bc285254532e3fdb3c7c43ee28a89930cc47cfee182941275c13fe6a8059b93",
+      "download_bytes": 239196,
+      "dimensions": [
+        1316,
+        571
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 91836,
+      "created_at": "2026-12-04T07:55:21.426192+00:00",
+      "id": "8e8a2fac-991a-4be1-a317-4011c335ab32",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796370920493-4y941d.png",
+      "http_status": 200,
+      "sha256": "ba026d56bb8159af5816ea601f67558bd14ed6bdcb27f162c78ef2069a0c7f80",
+      "download_bytes": 91836,
+      "dimensions": [
+        1327,
+        570
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 270099,
+      "created_at": "2026-12-04T07:55:21.681992+00:00",
+      "id": "86bdf082-0ee3-4df1-a284-1cb63131fef7",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796370920493-75dnku.jpg",
+      "http_status": 200,
+      "sha256": "a86d0b53a7f02aaecc21f4db861e3ef2c2dff2f68fd2f3e179a93eff22e69221",
+      "download_bytes": 270099,
+      "dimensions": [
+        1320,
+        573
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 259422,
+      "created_at": "2026-12-04T07:55:21.785415+00:00",
+      "id": "9aafc53c-348b-44cc-a412-3f4e8b959ffa",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796370920493-qwec5e.jpg",
+      "http_status": 200,
+      "sha256": "77aeeee911bf502c9b8859893d014181629dd605b06305fe10ffe7722a11cafa",
+      "download_bytes": 259422,
+      "dimensions": [
+        1315,
+        576
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 91836,
+      "created_at": "2026-12-04T07:55:47.197744+00:00",
+      "id": "93b32ae5-87bd-4a24-aafb-b2f07dde830a",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796370946441-0ihc2m.png",
+      "http_status": 200,
+      "sha256": "ba026d56bb8159af5816ea601f67558bd14ed6bdcb27f162c78ef2069a0c7f80",
+      "download_bytes": 91836,
+      "dimensions": [
+        1327,
+        570
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 91836,
+      "created_at": "2026-12-04T08:00:09.366326+00:00",
+      "id": "d2bcdcdd-0359-4c79-8db7-dfe53ba6f154",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796371208423-qzp71u.png",
+      "http_status": 200,
+      "sha256": "ba026d56bb8159af5816ea601f67558bd14ed6bdcb27f162c78ef2069a0c7f80",
+      "download_bytes": 91836,
+      "dimensions": [
+        1327,
+        570
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 259422,
+      "created_at": "2026-12-04T08:00:10.022432+00:00",
+      "id": "379d61b0-9f3d-4c4f-a48b-921e40b42277",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796371208658-ovtqdu.jpg",
+      "http_status": 200,
+      "sha256": "77aeeee911bf502c9b8859893d014181629dd605b06305fe10ffe7722a11cafa",
+      "download_bytes": 259422,
+      "dimensions": [
+        1315,
+        576
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 91836,
+      "created_at": "2026-12-04T08:00:10.091511+00:00",
+      "id": "645dcb70-a7aa-47b0-9a8c-bf054ed4fb42",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796371209146-y9l3tj.png",
+      "http_status": 200,
+      "sha256": "ba026d56bb8159af5816ea601f67558bd14ed6bdcb27f162c78ef2069a0c7f80",
+      "download_bytes": 91836,
+      "dimensions": [
+        1327,
+        570
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 270099,
+      "created_at": "2026-12-04T08:00:10.235516+00:00",
+      "id": "83a51581-3a17-410f-884e-96e4cd53b303",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796371208893-12q9tm.jpg",
+      "http_status": 200,
+      "sha256": "a86d0b53a7f02aaecc21f4db861e3ef2c2dff2f68fd2f3e179a93eff22e69221",
+      "download_bytes": 270099,
+      "dimensions": [
+        1320,
+        573
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 239196,
+      "created_at": "2026-12-04T08:00:10.376769+00:00",
+      "id": "5671b9cd-46c1-48f1-8f6d-1002f6d0bd5e",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796371209028-o04mdv.jpg",
+      "http_status": 200,
+      "sha256": "6bc285254532e3fdb3c7c43ee28a89930cc47cfee182941275c13fe6a8059b93",
+      "download_bytes": 239196,
+      "dimensions": [
+        1316,
+        571
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 176338,
+      "created_at": "2026-12-04T08:00:34.683462+00:00",
+      "id": "b7acb61b-2c17-490f-9ff6-d9f1c3bdffbd",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/frame-1796371233459-fa9e7626-f1c3-4315-bcca-9176af8b7e29.png",
+      "http_status": 200,
+      "sha256": "2b2272504daa60b701152173c2ea23587eb11481569fb9418b61fb0ee13243dc",
+      "download_bytes": 176338,
+      "dimensions": [
+        1432,
+        806
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 270099,
+      "created_at": "2026-12-04T08:00:42.821483+00:00",
+      "id": "83478fae-70c9-4a1d-8b91-96513879d67d",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796371241856-pt8yzk.jpg",
+      "http_status": 200,
+      "sha256": "a86d0b53a7f02aaecc21f4db861e3ef2c2dff2f68fd2f3e179a93eff22e69221",
+      "download_bytes": 270099,
+      "dimensions": [
+        1320,
+        573
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 91836,
+      "created_at": "2026-12-04T08:00:42.857054+00:00",
+      "id": "1125421c-cbc1-442d-936d-159963689148",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796371241856-9n6d4a.png",
+      "http_status": 200,
+      "sha256": "ba026d56bb8159af5816ea601f67558bd14ed6bdcb27f162c78ef2069a0c7f80",
+      "download_bytes": 91836,
+      "dimensions": [
+        1327,
+        570
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 239196,
+      "created_at": "2026-12-04T08:00:43.121982+00:00",
+      "id": "8c22ad77-5eac-4537-9711-2e6c1493171f",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796371241856-asmbxj.jpg",
+      "http_status": 200,
+      "sha256": "6bc285254532e3fdb3c7c43ee28a89930cc47cfee182941275c13fe6a8059b93",
+      "download_bytes": 239196,
+      "dimensions": [
+        1316,
+        571
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 259422,
+      "created_at": "2026-12-04T08:00:43.2614+00:00",
+      "id": "3943478a-ab46-4910-8aea-ac5b926c8961",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796371241856-t5ebcu.jpg",
+      "http_status": 200,
+      "sha256": "77aeeee911bf502c9b8859893d014181629dd605b06305fe10ffe7722a11cafa",
+      "download_bytes": 259422,
+      "dimensions": [
+        1315,
+        576
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 91836,
+      "created_at": "2026-12-04T08:01:23.939325+00:00",
+      "id": "2aa0b6a1-8d56-4252-bdcb-fbd8d4239427",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796371283215-en4ylh.png",
+      "http_status": 200,
+      "sha256": "ba026d56bb8159af5816ea601f67558bd14ed6bdcb27f162c78ef2069a0c7f80",
+      "download_bytes": 91836,
+      "dimensions": [
+        1327,
+        570
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 91836,
+      "created_at": "2026-12-04T08:01:31.075966+00:00",
+      "id": "4a18449d-8588-4553-87e8-7a47f3463337",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796371290397-wcaptv.png",
+      "http_status": 200,
+      "sha256": "ba026d56bb8159af5816ea601f67558bd14ed6bdcb27f162c78ef2069a0c7f80",
+      "download_bytes": 91836,
+      "dimensions": [
+        1327,
+        570
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 91836,
+      "created_at": "2026-12-04T08:01:37.279379+00:00",
+      "id": "c891dfa0-a853-497e-8f93-82503a643c68",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796371296298-1qbw4x.png",
+      "http_status": 200,
+      "sha256": "ba026d56bb8159af5816ea601f67558bd14ed6bdcb27f162c78ef2069a0c7f80",
+      "download_bytes": 91836,
+      "dimensions": [
+        1327,
+        570
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 91836,
+      "created_at": "2026-12-04T08:01:45.38069+00:00",
+      "id": "377df38e-890c-4fb3-97ea-d3af145e1a07",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796371304367-cqxmlb.png",
+      "http_status": 200,
+      "sha256": "ba026d56bb8159af5816ea601f67558bd14ed6bdcb27f162c78ef2069a0c7f80",
+      "download_bytes": 91836,
+      "dimensions": [
+        1327,
+        570
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 91836,
+      "created_at": "2026-12-04T08:01:59.009297+00:00",
+      "id": "d301de4f-9eb0-42f0-9e97-34b1d31901f8",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796371318496-sbw5v0.png",
+      "http_status": 200,
+      "sha256": "ba026d56bb8159af5816ea601f67558bd14ed6bdcb27f162c78ef2069a0c7f80",
+      "download_bytes": 91836,
+      "dimensions": [
+        1327,
+        570
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 91836,
+      "created_at": "2026-12-04T08:02:03.877051+00:00",
+      "id": "7ee9145c-cd90-4258-9a52-44e0117196c0",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796371322661-rtcw7b.png",
+      "http_status": 200,
+      "sha256": "ba026d56bb8159af5816ea601f67558bd14ed6bdcb27f162c78ef2069a0c7f80",
+      "download_bytes": 91836,
+      "dimensions": [
+        1327,
+        570
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 89953,
+      "created_at": "2026-12-04T08:02:12.887707+00:00",
+      "id": "1733b172-206e-42b1-be70-c429f178ef89",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796371331946-t01qsf.jpg",
+      "http_status": 200,
+      "sha256": "63c2efa9db42878f690a10c00aad47125e25685dcab3892f891cd6430ecd3c1c",
+      "download_bytes": 89953,
+      "dimensions": [
+        683,
+        1024
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 1559238,
+      "created_at": "2026-12-04T08:02:33.428709+00:00",
+      "id": "568234cb-044e-4284-904e-9ef3d85fad3b",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/ai-1796371351387-6japqm.png",
+      "http_status": 200,
+      "sha256": "75d485a490e01356928b3eebfb0c7e47f7f77310cb329b931e050b1ff20f9c74",
+      "download_bytes": 1559238,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 91836,
+      "created_at": "2026-12-04T08:03:57.523141+00:00",
+      "id": "a4eee3e5-5ef0-4a3b-9bda-db004215f20e",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796371436685-86vlxk.png",
+      "http_status": 200,
+      "sha256": "ba026d56bb8159af5816ea601f67558bd14ed6bdcb27f162c78ef2069a0c7f80",
+      "download_bytes": 91836,
+      "dimensions": [
+        1327,
+        570
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 259422,
+      "created_at": "2026-12-04T08:04:04.020298+00:00",
+      "id": "f455c6c9-e58b-43d0-8010-bfc9a1d7c4dd",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796371442622-2vusmv.jpg",
+      "http_status": 200,
+      "sha256": "77aeeee911bf502c9b8859893d014181629dd605b06305fe10ffe7722a11cafa",
+      "download_bytes": 259422,
+      "dimensions": [
+        1315,
+        576
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 270099,
+      "created_at": "2026-12-04T08:04:11.456958+00:00",
+      "id": "61b9e80e-2d7c-40bc-8f9a-ad064a081287",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796371450855-kft69j.jpg",
+      "http_status": 200,
+      "sha256": "a86d0b53a7f02aaecc21f4db861e3ef2c2dff2f68fd2f3e179a93eff22e69221",
+      "download_bytes": 270099,
+      "dimensions": [
+        1320,
+        573
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 89953,
+      "created_at": "2026-12-04T08:04:18.056641+00:00",
+      "id": "5a4c91bc-648e-475a-8bbf-4c1250801b32",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796371457077-q4sy68.jpg",
+      "http_status": 200,
+      "sha256": "63c2efa9db42878f690a10c00aad47125e25685dcab3892f891cd6430ecd3c1c",
+      "download_bytes": 89953,
+      "dimensions": [
+        683,
+        1024
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 270099,
+      "created_at": "2026-12-04T09:14:29.32416+00:00",
+      "id": "ab7df9df-b9e7-4346-94f1-4e444bfc36b3",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796375667961-p76ln1.jpg",
+      "http_status": 200,
+      "sha256": "a86d0b53a7f02aaecc21f4db861e3ef2c2dff2f68fd2f3e179a93eff22e69221",
+      "download_bytes": 270099,
+      "dimensions": [
+        1320,
+        573
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 272788,
+      "created_at": "2026-12-04T09:14:30.76581+00:00",
+      "id": "02b356cb-7b92-4a4e-99c8-d0347a850aa4",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796375669455-9clvst.jpg",
+      "http_status": 200,
+      "sha256": "459905117fbd6fbd71e9bb7e8b9987f11b7a57e02b3346fcaf681ed372dade23",
+      "download_bytes": 272788,
+      "dimensions": [
+        1321,
+        572
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 239196,
+      "created_at": "2026-12-04T09:14:31.572342+00:00",
+      "id": "ff2a8c6b-b39b-418e-98c7-ccec1c6c6461",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796375670962-v9lw4y.jpg",
+      "http_status": 200,
+      "sha256": "6bc285254532e3fdb3c7c43ee28a89930cc47cfee182941275c13fe6a8059b93",
+      "download_bytes": 239196,
+      "dimensions": [
+        1316,
+        571
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 278041,
+      "created_at": "2026-12-04T09:14:33.069461+00:00",
+      "id": "3144f520-f66c-439e-b9bc-f46763f2379b",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796375672466-5suoai.jpg",
+      "http_status": 200,
+      "sha256": "e80aa0a70f079fcd37c17aefe7339239b4a3c2a7e5ff3fd4006d7cb02a2495d8",
+      "download_bytes": 278041,
+      "dimensions": [
+        1312,
+        576
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 789993,
+      "created_at": "2026-12-04T09:14:44.957517+00:00",
+      "id": "9f6cbf7b-b582-420f-91ff-99dcc0d28660",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/frame-1796375683812-71f569a7-2905-47f1-a0e2-b34e47d62995.png",
+      "http_status": 200,
+      "sha256": "f6a37d325469425e519f4ef38512c133203d36b3cf18907831d36cd1ae9cf582",
+      "download_bytes": 789993,
+      "dimensions": [
+        1426,
+        803
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 270099,
+      "created_at": "2026-12-04T09:15:23.132402+00:00",
+      "id": "a0160f59-d82c-4c8b-bebb-193cacc86af9",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796375721717-hje508.jpg",
+      "http_status": 200,
+      "sha256": "a86d0b53a7f02aaecc21f4db861e3ef2c2dff2f68fd2f3e179a93eff22e69221",
+      "download_bytes": 270099,
+      "dimensions": [
+        1320,
+        573
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 272788,
+      "created_at": "2026-12-04T09:15:24.573708+00:00",
+      "id": "1ab84d3f-9091-4445-8320-524735b1ded1",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796375723210-d7m3rj.jpg",
+      "http_status": 200,
+      "sha256": "459905117fbd6fbd71e9bb7e8b9987f11b7a57e02b3346fcaf681ed372dade23",
+      "download_bytes": 272788,
+      "dimensions": [
+        1321,
+        572
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 239196,
+      "created_at": "2026-12-04T09:15:26.003496+00:00",
+      "id": "2692c34f-61c0-40ed-86da-55d9f4d42c06",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796375724715-bhqnxn.jpg",
+      "http_status": 200,
+      "sha256": "6bc285254532e3fdb3c7c43ee28a89930cc47cfee182941275c13fe6a8059b93",
+      "download_bytes": 239196,
+      "dimensions": [
+        1316,
+        571
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 278041,
+      "created_at": "2026-12-04T09:15:27.615581+00:00",
+      "id": "34c54ae3-74e4-4c62-994b-f064ec895791",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796375726220-prp2hi.jpg",
+      "http_status": 200,
+      "sha256": "e80aa0a70f079fcd37c17aefe7339239b4a3c2a7e5ff3fd4006d7cb02a2495d8",
+      "download_bytes": 278041,
+      "dimensions": [
+        1312,
+        576
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 807549,
+      "created_at": "2026-12-04T09:16:42.075475+00:00",
+      "id": "b74bb009-86e2-4044-b881-8693173f7d3b",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/frame-1796375800377-5a15e30e-f010-44c7-b7fb-f2d83d907b02.png",
+      "http_status": 200,
+      "sha256": "e61dae4c146222d424ea99e8d951a5d33b21af055dbb91598e9f1d65de48ad12",
+      "download_bytes": 807549,
+      "dimensions": [
+        1416,
+        797
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 270099,
+      "created_at": "2026-12-04T09:17:32.081432+00:00",
+      "id": "d316dbbf-9edf-49c5-b663-04f4d20b339d",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796375850728-zszbe5.jpg",
+      "http_status": 200,
+      "sha256": "a86d0b53a7f02aaecc21f4db861e3ef2c2dff2f68fd2f3e179a93eff22e69221",
+      "download_bytes": 270099,
+      "dimensions": [
+        1320,
+        573
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 272788,
+      "created_at": "2026-12-04T09:17:33.571962+00:00",
+      "id": "213f9f5f-2a63-4777-a7f1-11fbbee99c22",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796375852221-gw9dzo.jpg",
+      "http_status": 200,
+      "sha256": "459905117fbd6fbd71e9bb7e8b9987f11b7a57e02b3346fcaf681ed372dade23",
+      "download_bytes": 272788,
+      "dimensions": [
+        1321,
+        572
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 239196,
+      "created_at": "2026-12-04T09:17:34.331371+00:00",
+      "id": "1fb5d331-ddf1-4091-899b-a6d3d3b82df4",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796375853726-hf8irs.jpg",
+      "http_status": 200,
+      "sha256": "6bc285254532e3fdb3c7c43ee28a89930cc47cfee182941275c13fe6a8059b93",
+      "download_bytes": 239196,
+      "dimensions": [
+        1316,
+        571
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 278041,
+      "created_at": "2026-12-04T09:17:35.860126+00:00",
+      "id": "6bc3aa69-258b-4afa-b19c-26cdb24ca44f",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796375855233-zjz2bx.jpg",
+      "http_status": 200,
+      "sha256": "e80aa0a70f079fcd37c17aefe7339239b4a3c2a7e5ff3fd4006d7cb02a2495d8",
+      "download_bytes": 278041,
+      "dimensions": [
+        1312,
+        576
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 807549,
+      "created_at": "2026-12-04T09:18:54.578403+00:00",
+      "id": "61188d13-5bc1-423c-8945-fb8919f9a57c",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/frame-1796375932884-48c33057-94a5-45b2-8452-556a28f22767.png",
+      "http_status": 200,
+      "sha256": "e61dae4c146222d424ea99e8d951a5d33b21af055dbb91598e9f1d65de48ad12",
+      "download_bytes": 807549,
+      "dimensions": [
+        1416,
+        797
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 270099,
+      "created_at": "2026-12-04T09:19:25.144066+00:00",
+      "id": "6ee6abfb-8b4b-4504-b7d3-8cc4ee1b1209",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796375963798-fyroaq.jpg",
+      "http_status": 200,
+      "sha256": "a86d0b53a7f02aaecc21f4db861e3ef2c2dff2f68fd2f3e179a93eff22e69221",
+      "download_bytes": 270099,
+      "dimensions": [
+        1320,
+        573
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 272788,
+      "created_at": "2026-12-04T09:19:26.528389+00:00",
+      "id": "738bb3c9-e51c-495b-afeb-5762e999c9c4",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796375965299-y4dm7s.jpg",
+      "http_status": 200,
+      "sha256": "459905117fbd6fbd71e9bb7e8b9987f11b7a57e02b3346fcaf681ed372dade23",
+      "download_bytes": 272788,
+      "dimensions": [
+        1321,
+        572
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 239196,
+      "created_at": "2026-12-04T09:19:27.395709+00:00",
+      "id": "ef604d56-ddf9-438d-b6d6-94125877bb7b",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796375966802-qjnt6t.jpg",
+      "http_status": 200,
+      "sha256": "6bc285254532e3fdb3c7c43ee28a89930cc47cfee182941275c13fe6a8059b93",
+      "download_bytes": 239196,
+      "dimensions": [
+        1316,
+        571
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 278041,
+      "created_at": "2026-12-04T09:19:28.938663+00:00",
+      "id": "4e51b5e0-a04b-4fbe-bb90-dab64e3f302e",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796375968309-9cgs7z.jpg",
+      "http_status": 200,
+      "sha256": "e80aa0a70f079fcd37c17aefe7339239b4a3c2a7e5ff3fd4006d7cb02a2495d8",
+      "download_bytes": 278041,
+      "dimensions": [
+        1312,
+        576
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 480001,
+      "created_at": "2026-12-04T09:20:45.225227+00:00",
+      "id": "898397a0-9cbb-43ff-b576-01249c416eec",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/redraw-1796376043648-c0766ef6-2b05-43d3-a0ea-f74fb37fb177.png",
+      "http_status": 200,
+      "sha256": "48298566263368cc172bba519e7725901b7697ab1c02621dcc66c29b6a68ab26",
+      "download_bytes": 480001,
+      "dimensions": [
+        1560,
+        2088
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "visual_content_consistent_with_test_report",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 278041,
+      "created_at": "2026-12-04T09:22:24.793146+00:00",
+      "id": "a7d7fb01-1185-4acf-bf5c-14ca48291454",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796376143383-8x9dmj.jpg",
+      "http_status": 200,
+      "sha256": "e80aa0a70f079fcd37c17aefe7339239b4a3c2a7e5ff3fd4006d7cb02a2495d8",
+      "download_bytes": 278041,
+      "dimensions": [
+        1312,
+        576
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    },
+    {
+      "bucket": "signal-media",
+      "bytes": 278041,
+      "created_at": "2026-12-04T09:23:19.777709+00:00",
+      "id": "41a84a25-5de9-43a7-97e9-92e075951184",
+      "path": "13926bcc-d3df-4ef5-bc56-7181ae4302a2/1796376198350-zs838k.jpg",
+      "http_status": 200,
+      "sha256": "e80aa0a70f079fcd37c17aefe7339239b4a3c2a7e5ff3fd4006d7cb02a2495d8",
+      "download_bytes": 278041,
+      "dimensions": [
+        1312,
+        576
+      ],
+      "disposition": "candidate_not_authorized_for_deletion",
+      "source_evidence": "same_sha256_as_protected_original",
+      "deleted": false
+    }
+  ],
+  "reference_scan": [
+    {
+      "table": "account_link_codes",
+      "matched_rows": 0
+    },
+    {
+      "table": "account_merges",
+      "matched_rows": 0
+    },
+    {
+      "table": "ad_spend",
+      "matched_rows": 0
+    },
+    {
+      "table": "admin_view_as_sessions",
+      "matched_rows": 0
+    },
+    {
+      "table": "ai_gateway_usage_logs",
+      "matched_rows": 0
+    },
+    {
+      "table": "announcements",
+      "matched_rows": 0
+    },
+    {
+      "table": "audit_logs",
+      "matched_rows": 0
+    },
+    {
+      "table": "backfill_job_queue",
+      "matched_rows": 0
+    },
+    {
+      "table": "bsr_coverage_daily",
+      "matched_rows": 0
+    },
+    {
+      "table": "checkup_analysis_jobs",
+      "matched_rows": 0
+    },
+    {
+      "table": "checkup_daily_reminders",
+      "matched_rows": 0
+    },
+    {
+      "table": "checkup_entitlements",
+      "matched_rows": 0
+    },
+    {
+      "table": "checkup_knowledge_candidates",
+      "matched_rows": 0
+    },
+    {
+      "table": "checkup_knowledge_hits",
+      "matched_rows": 0
+    },
+    {
+      "table": "checkup_knowledge_items",
+      "matched_rows": 0
+    },
+    {
+      "table": "checkup_pending_grants",
+      "matched_rows": 0
+    },
+    {
+      "table": "checkup_plans",
+      "matched_rows": 0
+    },
+    {
+      "table": "checkup_prediction_accuracy",
+      "matched_rows": 0
+    },
+    {
+      "table": "checkup_price_misses",
+      "matched_rows": 0
+    },
+    {
+      "table": "checkup_storage",
+      "matched_rows": 0
+    },
+    {
+      "table": "checkup_subscriptions",
+      "matched_rows": 0
+    },
+    {
+      "table": "checkup_trade_memos",
+      "matched_rows": 0
+    },
+    {
+      "table": "checkup_usage",
+      "matched_rows": 0
+    },
+    {
+      "table": "chips_prefetch_targets",
+      "matched_rows": 0
+    },
+    {
+      "table": "conversions",
+      "matched_rows": 0
+    },
+    {
+      "table": "cron_dispatch_log",
+      "matched_rows": 0
+    },
+    {
+      "table": "crypto_symbol_map",
+      "matched_rows": 0
+    },
+    {
+      "table": "current_prices",
+      "matched_rows": 0
+    },
+    {
+      "table": "data_source_health",
+      "matched_rows": 0
+    },
+    {
+      "table": "data_source_refresh_logs",
+      "matched_rows": 0
+    },
+    {
+      "table": "edge_function_auth_events",
+      "matched_rows": 0
+    },
+    {
+      "table": "event_registrations",
+      "matched_rows": 0
+    },
+    {
+      "table": "expert_ai_access_logs",
+      "matched_rows": 0
+    },
+    {
+      "table": "expert_ai_conversations",
+      "matched_rows": 0
+    },
+    {
+      "table": "expert_ai_fewshots",
+      "matched_rows": 0
+    },
+    {
+      "table": "expert_ai_index_runs",
+      "matched_rows": 0
+    },
+    {
+      "table": "expert_ai_messages",
+      "matched_rows": 0
+    },
+    {
+      "table": "expert_ai_personas",
+      "matched_rows": 0
+    },
+    {
+      "table": "expert_ai_training_sessions",
+      "matched_rows": 0
+    },
+    {
+      "table": "expert_article_ai_usage",
+      "matched_rows": 0
+    },
+    {
+      "table": "expert_article_push_log",
+      "matched_rows": 0
+    },
+    {
+      "table": "expert_article_revisions",
+      "matched_rows": 0
+    },
+    {
+      "table": "expert_articles",
+      "matched_rows": 0
+    },
+    {
+      "table": "expert_knowledge_chunks",
+      "matched_rows": 0
+    },
+    {
+      "table": "expert_limit_up_hits",
+      "matched_rows": 0
+    },
+    {
+      "table": "expert_line_channels",
+      "matched_rows": 0
+    },
+    {
+      "table": "expert_payouts",
+      "matched_rows": 0
+    },
+    {
+      "table": "expert_plans",
+      "matched_rows": 0
+    },
+    {
+      "table": "expert_public_samples",
+      "matched_rows": 0
+    },
+    {
+      "table": "expert_reason_templates",
+      "matched_rows": 0
+    },
+    {
+      "table": "expert_signal_legs",
+      "matched_rows": 0
+    },
+    {
+      "table": "expert_signal_templates",
+      "matched_rows": 0
+    },
+    {
+      "table": "expert_signals",
+      "matched_rows": 0
+    },
+    {
+      "table": "experts",
+      "matched_rows": 0
+    },
+    {
+      "table": "finmind_inflight_requests",
+      "matched_rows": 0
+    },
+    {
+      "table": "finmind_quota_pools",
+      "matched_rows": 0
+    },
+    {
+      "table": "finmind_upstream_quota",
+      "matched_rows": 0
+    },
+    {
+      "table": "forward_eps_estimates",
+      "matched_rows": 0
+    },
+    {
+      "table": "forward_eps_extractions",
+      "matched_rows": 0
+    },
+    {
+      "table": "function_run_logs",
+      "matched_rows": 0
+    },
+    {
+      "table": "fx_rates",
+      "matched_rows": 0
+    },
+    {
+      "table": "holding_meta_override_history",
+      "matched_rows": 0
+    },
+    {
+      "table": "holding_meta_overrides",
+      "matched_rows": 0
+    },
+    {
+      "table": "holdings_fix_proposals",
+      "matched_rows": 0
+    },
+    {
+      "table": "industry_chain_membership",
+      "matched_rows": 0
+    },
+    {
+      "table": "institutional_new_stock_queue",
+      "matched_rows": 0
+    },
+    {
+      "table": "internal_cron_secrets",
+      "matched_rows": 0
+    },
+    {
+      "table": "knowledge_backfill_progress",
+      "matched_rows": 0
+    },
+    {
+      "table": "knowledge_backtest_runs",
+      "matched_rows": 0
+    },
+    {
+      "table": "knowledge_grid_search_results",
+      "matched_rows": 0
+    },
+    {
+      "table": "line_binding_codes",
+      "matched_rows": 0
+    },
+    {
+      "table": "line_login_nonces",
+      "matched_rows": 0
+    },
+    {
+      "table": "line_oauth_states",
+      "matched_rows": 0
+    },
+    {
+      "table": "line_push_jobs",
+      "matched_rows": 0
+    },
+    {
+      "table": "line_push_receipts",
+      "matched_rows": 0
+    },
+    {
+      "table": "market_data_requests",
+      "matched_rows": 0
+    },
+    {
+      "table": "member_line_bindings",
+      "matched_rows": 0
+    },
+    {
+      "table": "member_subscriptions",
+      "matched_rows": 0
+    },
+    {
+      "table": "notifications",
+      "matched_rows": 0
+    },
+    {
+      "table": "official_share_registry",
+      "matched_rows": 0
+    },
+    {
+      "table": "payment_intents",
+      "matched_rows": 0
+    },
+    {
+      "table": "payment_providers",
+      "matched_rows": 0
+    },
+    {
+      "table": "payment_settings",
+      "matched_rows": 0
+    },
+    {
+      "table": "payment_transactions",
+      "matched_rows": 0
+    },
+    {
+      "table": "paywall_events",
+      "matched_rows": 0
+    },
+    {
+      "table": "perf_metrics",
+      "matched_rows": 0
+    },
+    {
+      "table": "plaid_access_tokens",
+      "matched_rows": 0
+    },
+    {
+      "table": "plaid_connections",
+      "matched_rows": 0
+    },
+    {
+      "table": "plaid_holding_drafts",
+      "matched_rows": 0
+    },
+    {
+      "table": "plaid_sync_runs",
+      "matched_rows": 0
+    },
+    {
+      "table": "plan_split_overrides",
+      "matched_rows": 0
+    },
+    {
+      "table": "position_event_reconstruction_issues",
+      "matched_rows": 0
+    },
+    {
+      "table": "position_events",
+      "matched_rows": 0
+    },
+    {
+      "table": "price_parity_events",
+      "matched_rows": 0
+    },
+    {
+      "table": "price_quota_ledger",
+      "matched_rows": 0
+    },
+    {
+      "table": "price_quota_pools",
+      "matched_rows": 0
+    },
+    {
+      "table": "processed_webhook_events",
+      "matched_rows": 0
+    },
+    {
+      "table": "profiles",
+      "matched_rows": 0
+    },
+    {
+      "table": "publish_batch_attempts",
+      "matched_rows": 0
+    },
+    {
+      "table": "referral_attributions",
+      "matched_rows": 0
+    },
+    {
+      "table": "referral_channels",
+      "matched_rows": 0
+    },
+    {
+      "table": "remittance_orders",
+      "matched_rows": 0
+    },
+    {
+      "table": "revenue_splits",
+      "matched_rows": 0
+    },
+    {
+      "table": "signal_trade_applications",
+      "matched_rows": 0
+    },
+    {
+      "table": "stock_annual_revenue_mix",
+      "matched_rows": 0
+    },
+    {
+      "table": "stock_fundamentals",
+      "matched_rows": 0
+    },
+    {
+      "table": "stock_industry_map",
+      "matched_rows": 0
+    },
+    {
+      "table": "stock_names",
+      "matched_rows": 0
+    },
+    {
+      "table": "subscriber_expiry_reminders",
+      "matched_rows": 0
+    },
+    {
+      "table": "system_alerts",
+      "matched_rows": 0
+    },
+    {
+      "table": "system_jobs_log",
+      "matched_rows": 0
+    },
+    {
+      "table": "system_kill_switches",
+      "matched_rows": 0
+    },
+    {
+      "table": "target_price_history",
+      "matched_rows": 0
+    },
+    {
+      "table": "trade_records",
+      "matched_rows": 0
+    },
+    {
+      "table": "trade_signals",
+      "matched_rows": 0
+    },
+    {
+      "table": "traffic_debug_event_daily",
+      "matched_rows": 0
+    },
+    {
+      "table": "tw_bsr_api_reservations",
+      "matched_rows": 0
+    },
+    {
+      "table": "tw_bsr_api_usage",
+      "matched_rows": 0
+    },
+    {
+      "table": "tw_bsr_attempt_logs",
+      "matched_rows": 0
+    },
+    {
+      "table": "tw_bsr_daily_snapshot_status",
+      "matched_rows": 0
+    },
+    {
+      "table": "tw_bsr_degrade_events",
+      "matched_rows": 0
+    },
+    {
+      "table": "tw_bsr_fetch_failures",
+      "matched_rows": 0
+    },
+    {
+      "table": "tw_bsr_keepwarm_metrics",
+      "matched_rows": 0
+    },
+    {
+      "table": "tw_bsr_sync_config",
+      "matched_rows": 0
+    },
+    {
+      "table": "tw_bsr_sync_config_history",
+      "matched_rows": 0
+    },
+    {
+      "table": "tw_bsr_sync_locks",
+      "matched_rows": 0
+    },
+    {
+      "table": "tw_bsr_sync_queue",
+      "matched_rows": 0
+    },
+    {
+      "table": "tw_bsr_upstream_probe",
+      "matched_rows": 0
+    },
+    {
+      "table": "tw_industry_peers",
+      "matched_rows": 0
+    },
+    {
+      "table": "tw_market_holidays",
+      "matched_rows": 0
+    },
+    {
+      "table": "tw_month_revenue",
+      "matched_rows": 0
+    },
+    {
+      "table": "tw_sales_basis",
+      "matched_rows": 0
+    },
+    {
+      "table": "user_performances",
+      "matched_rows": 0
+    },
+    {
+      "table": "warrant_expiry",
+      "matched_rows": 0
+    }
+  ]
+}
