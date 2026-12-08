@@ -79,6 +79,7 @@ export function PayrollStatement({ expertSlug }: { expertSlug?: string }) {
           </p>
           <p className="text-muted-foreground">
             薪資依服務期滿月計價：付款日加一個週期的期滿日落在哪個月，就算在哪個月；年繳拆 12 期。期滿前退款，未滿期的部分不計。於隔月 5 號發放。
+            月繳 799／年繳 7,990 的薪資扣費收入基準為每期 750／625，再依原比例分潤；前 20 筆拿扣費基數全額，已發放月份維持原快照。
           </p>
         </div>
 

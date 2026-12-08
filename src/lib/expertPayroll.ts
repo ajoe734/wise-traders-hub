@@ -5,7 +5,7 @@
  * - 歸月：服務期滿月。期滿日 = 付款日（paid_at，缺漏退回 created_at）+ 週期，
  *   不看訂閱紀錄上被手動延長的到期日。月繳 1 期；年繳拆 12 期，每期 = 分潤/12（尾差放最後一期），
  *   每期計入其滿期日的台北月份。
- * - 金額：revenue_splits.expert_amount，不重算比例。
+ * - 金額：沿用 revenue_splits 比例；指定價位以薪資扣費基數計價，不改金流紀錄。
  * - 退款：還沒滿期的期數不計入（金流商部分退款依比例縮減未滿期期數）；已滿期的不扣回。
  * - 已標記發放的月份使用快照，數字不再變動。
  * - 應發為負數時，延續到下個月（carry）。
@@ -26,6 +26,8 @@ export interface PayrollTx {
   subscription_id: string | null;
   /** 金額；退款紀錄為負值（金流商退款會另插一筆負額 refunded 交易）。 */
   amount?: number | null;
+  /** 薪資專用扣費基數（整筆）；不修改實際收款或分潤紀錄。 */
+  payroll_net?: number;
 }
 export interface PayoutLock {
   expert_id: string;
@@ -41,6 +43,7 @@ export interface PayoutLock {
   tx_count: number;
   student_count: number;
   clawback_items?: ClawbackItem[] | null;
+  recognition_items?: RecognitionItem[] | null;
 }
 export interface ClawbackItem { transaction_id: string; amount: number; fromMonth: string; refundMonth?: string }
 export interface PayrollRow {
@@ -85,7 +88,26 @@ export function payDate(m: string): string {
   return `${nextMonth(m).replace('-', '/')}/05`;
 }
 
-const r2 = (n: number) => Math.round(n * 100) / 100;
+const r2 = (n: number) => Math.round(n * 100) / 100 || 0;
+
+/** 同彥愷價位：月繳 799 扣費後 750；年繳 7990 扣費後 7500（每期 625）。 */
+export function payrollIncomeBasis(amount: number | null | undefined, cycle: string | undefined): number | undefined {
+  const { n, unknown } = cycleInstallments(cycle);
+  if (unknown) return undefined;
+  if (n === 1 && Number(amount) === 799) return 750;
+  if (n === 12 && Number(amount) === 7990) return 625 * 12;
+  return undefined;
+}
+
+function payrollAmounts(s: PayrollSplit, t: PayrollTx) {
+  const originalNet = Number(s.net) || 0;
+  const originalExpert = Number(s.expert_amount) || 0;
+  if (t.payroll_net === undefined || originalNet <= 0) {
+    return { net: originalNet, expert: originalExpert, platform: Number(s.platform_amount) || 0 };
+  }
+  const expert = r2(t.payroll_net * originalExpert / originalNet);
+  return { net: t.payroll_net, expert, platform: r2(t.payroll_net - expert) };
+}
 
 /** 台北日期 + n 個月（月底夾住），回傳 ISO。 */
 export function addMonthsTaipei(iso: string, n: number): string {
@@ -154,7 +176,7 @@ export function payrollReconciliation(
     const st = String(t.status);
     if (st !== 'paid' && st !== 'refunded') continue;
     const paidIso = t.paid_at || t.created_at;
-    const exp = Number(s.expert_amount) || 0;
+    const exp = payrollAmounts(s, t).expert;
     const paidMonth = taipeiMonth(paidIso);
     const cycle = t.subscription_id ? subCycle[t.subscription_id] : undefined;
     const full = recognitionSchedule(t.id, t.subscription_id, paidIso, exp, cycle);
@@ -214,7 +236,8 @@ export function computePayroll(
     const st = String(t.status);
     if (st !== 'paid' && st !== 'refunded') continue;
     const paidIso = t.paid_at || t.created_at;
-    const exp = Number(s.expert_amount) || 0;
+    const amounts = payrollAmounts(s, t);
+    const exp = amounts.expert;
     const cycle = t.subscription_id ? subCycle[t.subscription_id] : undefined;
     const { n } = cycleInstallments(cycle);
     let cutoff: string | null = null, keep = 0;
@@ -232,18 +255,22 @@ export function computePayroll(
     }
     const items = recognitionSchedule(t.id, t.subscription_id, paidIso, exp, cycle, cutoff, keep);
     const ratio = exp ? 1 / exp : 0;
+    const netSchedule = t.payroll_net === undefined ? null : new Map(
+      recognitionSchedule(t.id, t.subscription_id, paidIso, amounts.net, cycle, cutoff, keep).map((it) => [it.k, it.amount]),
+    );
     for (const it of items) {
       const month = taipeiMonth(it.end_at);
       if (lockMap.has(`${s.expert_id}|${month}`)) { get(s.expert_id, month); continue; }
       const a = get(s.expert_id, month);
       a.earnings += it.amount;
-      a.net += (Number(s.net) || 0) * it.amount * ratio;
-      a.platform += (Number(s.platform_amount) || 0) * it.amount * ratio;
+      const net = netSchedule?.get(it.k) ?? amounts.net * it.amount * ratio;
+      a.net += net;
+      a.platform += netSchedule ? net - it.amount : amounts.platform * it.amount * ratio;
       a.tx.add(t.id);
       const u = t.subscription_id ? subUser[t.subscription_id] : undefined;
       a.users.add(u || t.id);
       a.items.push(it);
-      if (promo) itemNet.set(it, (Number(s.net) || 0) * it.amount * ratio);
+      if (promo) itemNet.set(it, net);
     }
   }
 
@@ -281,7 +308,7 @@ export function computePayroll(
           expert_id: expert, month: m, earnings: Number(lock.earnings), net: Number(lock.net),
           platform_amount: Number(lock.platform_amount), tx_count: lock.tx_count, student_count: lock.student_count,
           clawback: Number(lock.clawback), clawbackItems: lock.clawback_items ?? [], carry_in: Number(lock.carry_in),
-          amount: Number(lock.amount), locked: true, paid_at: lock.paid_at, items: [],
+          amount: Number(lock.amount), locked: true, paid_at: lock.paid_at, items: lock.recognition_items ?? [],
         };
       } else {
         const earnings = r2(a?.earnings ?? 0);

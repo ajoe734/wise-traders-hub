@@ -2,6 +2,8 @@
  * 月結薪資輸入整理（純函式）。管理員「月結薪資」與老師「對帳明細」共用，
  * 確保兩邊的「本月前 20 筆不抽成」排除名單與名字對照完全相同。
  */
+import { payrollIncomeBasis } from './expertPayroll';
+
 export interface PayrollRaw {
   splits: any[];
   txs: any[];
@@ -27,5 +29,6 @@ export function preparePayrollData(raw: PayrollRaw) {
   const excludedTx = new Set<string>();
   for (const s of raw.splits) if (s.rule_source === 'checkup_default') excludedTx.add(s.transaction_id);
   for (const t of raw.txs) if (t.subscription_id && testers.has(subUser[t.subscription_id])) excludedTx.add(t.id);
-  return { subPlan, names, planNames, excludedTx, subCycle, splits: raw.splits, txs: raw.txs, refundAt, subUser, experts: raw.experts, locks: raw.locks };
+  const txs = raw.txs.map((t) => ({ ...t, payroll_net: payrollIncomeBasis(t.amount, subCycle[t.subscription_id]) }));
+  return { subPlan, names, planNames, excludedTx, subCycle, splits: raw.splits, txs, refundAt, subUser, experts: raw.experts, locks: raw.locks };
 }
