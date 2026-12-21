@@ -9,7 +9,7 @@
  *   1. `Signals.tsx` header 提示：`{authoringWindowLabel}，{publishMomentLabel}（本週待發布 N 筆）`
  *   2. `Signals.tsx` 提前發布按鈕 title / label
  *   3. `EarlyPublishDialog`（實際組件）標題、描述、`publishMomentLabel` 內嵌文字
- *   4. `AdminLayout` 側邊欄 hint（`週記於每週五 20:00 統一開放發布`）
+ *   4. `AdminLayout` 側邊欄 hint（依市場使用 `nextPublishMomentLabel`）
  *   5. `publish-weekly-journals` edge function 對訂閱者寫入的通知：
  *        title: `{expertName} 本週週記已提前開放`
  *        link:  `/app/expert/{slug}`
@@ -47,10 +47,12 @@ function buildEarlyOpenNotification(expertName: string, slug: string) {
 }
 
 // 與 AdminLayout.tsx 的 side-nav hint 保持同源
-const ADMIN_LAYOUT_SIDENAV_HINT = '週記於每週五 20:00 統一開放發布';
+const adminLayoutSidenavHint = (assetClass: string) =>
+  `週記於${nextPublishMomentLabel(assetClass)}`;
 
 // 與 Dashboard.tsx 撰寫本週週記卡片描述同源
-const DASHBOARD_PENDING_HINT = '週記儲存後狀態為「待發布」，本週五 20:00 統一開放發布';
+const dashboardPendingHint = (assetClass: string) =>
+  `週記儲存後狀態為「待發布」，本${nextPublishMomentLabel(assetClass)}`;
 
 interface MarketPanelProps {
   market: 'TW' | 'US';
@@ -82,10 +84,10 @@ function MarketPanel({ market, assetClass, expertName, expertSlug, pendingCount 
       </p>
 
       {/* 2) AdminLayout side-nav hint */}
-      <p data-testid={`sidenav-hint-${testid}`}>{ADMIN_LAYOUT_SIDENAV_HINT}</p>
+      <p data-testid={`sidenav-hint-${testid}`}>{adminLayoutSidenavHint(assetClass)}</p>
 
       {/* 3) Dashboard 待辦提示 */}
-      <p data-testid={`dashboard-hint-${testid}`}>{DASHBOARD_PENDING_HINT}</p>
+      <p data-testid={`dashboard-hint-${testid}`}>{dashboardPendingHint(assetClass)}</p>
 
       {/* 4) 提前開放按鈕 — 與 Signals.tsx L214-221 同源 */}
       <Button

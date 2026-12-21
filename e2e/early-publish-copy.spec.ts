@@ -38,14 +38,14 @@ for (const market of ['tw', 'us'] as const) {
       await expect(headerHint).toContainText('本週待發布');
       await expect(headerHint).not.toContainText('下週');
 
-      // 2) AdminLayout side-nav hint — 統一為「本週五 20:00 統一開放發布」
+      // 2) AdminLayout side-nav hint — 依市場顯示統一開放時刻
       await expect(page.getByTestId(`sidenav-hint-${market}`)).toHaveText(
-        '週記於每週五 20:00 統一開放發布',
+        `週記於${expectedMomentLabel}`,
       );
 
-      // 3) Dashboard 待辦提示 — 明確「本週五」
+      // 3) Dashboard 待辦提示 — 依市場顯示本週統一開放時刻
       await expect(page.getByTestId(`dashboard-hint-${market}`)).toContainText(
-        '本週五 20:00 統一開放發布',
+        `本${expectedMomentLabel}`,
       );
 
       // 4) 提前開放按鈕 label & title

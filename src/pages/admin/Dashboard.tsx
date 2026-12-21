@@ -11,6 +11,7 @@ import { cn } from '@/lib/utils';
 import { Users, Radio, TrendingUp, DollarSign, BookOpen, ArrowRight, Wallet } from 'lucide-react';
 import { AnimatedNumber } from '@/components/AnimatedNumber';
 import { getActionMeta, getSignalDisplayInstrument } from '@/lib/signalAction';
+import { nextPublishMomentLabel } from '@/lib/publishingWindow';
 
 const AdminDashboard = () => {
   const { expertSlug } = useParams<{ expertSlug: string }>();
@@ -194,7 +195,7 @@ const AdminDashboard = () => {
                 <div>
                   <h3 className="font-semibold">📓 撰寫本週週記</h3>
                   <p className="text-xs text-muted-foreground mt-0.5">
-                    週記儲存後狀態為「待發布」，本週五 20:00 統一開放發布
+                    {`週記儲存後狀態為「待發布」，本${nextPublishMomentLabel(expert.asset_class)}`}
                   </p>
                 </div>
               </div>
